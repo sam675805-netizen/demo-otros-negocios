@@ -1,0 +1,21 @@
+DEMO Carnicería y pollería,Privado / ficticio
+Alcance,"Expendio minorista ficticio de carne/aves crudas. Sin sacrificio, elaboración de embutidos, transporte real, cocción ni atención al público."
+Corte demo,2026-10-04
+Efectos,"Sin cobros, mensajes, trámites ni compras."
+Fórmulas,Hasta fila 1000; blanco no alerta.
+Validación,"Dropdown estricto, rechazo UI no probado."
+REQ / recepción,"NOM-194-SSA1-2004 vigente, 6.9.2: registro de procedencia con fecha/producto/procedencia/cantidad/temperatura/lote/fechas aplicables/país/receptor. Rechazar alteraciones y refrigerar de inmediato. Demo ofrece estructura, no prueba inocuidad."
+REQ / higiene y equipo,"NOM-194 6.9: superficies limpiables, equipos con termómetro, separación de especies/crudos y limpieza. NOM-251 vigente: higiene, agua, plagas, personal y almacenamiento según alcance. No copiar límites de fábrica/transporte como límite universal de expendio."
+REQ / información; conflicto por revisar,NOM-194 6.9.3 contiene leyendas sobre enjuague de carne/pollo. CDC actual dice pollo crudo no necesita lavarse y advierte contaminación. No generar cartel o instrucción de lavado en demo: resolver texto legal y comunicación segura con autoridad antes del piloto.
+REQ / consumidor y aviso,"LFPC: total/condiciones/comprobante. COFEPRIS publica aviso de productos/servicios 05-018; modalidad, giro y autoridad local por verificar. No trámite o permiso acreditado."
+BP / revisión,Estado retenido o campos pendientes requieren revisión responsable; no liberar alimento automáticamente. Temperatura medida no sustituye cadena de frío ni examen del producto.
+Fuente oficial,https://salud.gob.mx/unidades/cdi/nom/194ssa104.html
+Fuente oficial,https://platiica.economia.gob.mx/normalizacion/nom-194-ssa1-2004/
+Fuente oficial,https://dof.gob.mx/normasOficiales/3980/salud.htm
+Fuente oficial,https://platiica.economia.gob.mx/normalizacion/nom-251-ssa1-2009/
+Fuente oficial,https://www.gob.mx/cofepris/acciones-y-programas/aviso-de-funcionamiento-de-responsable-sanitario-y-de-modificacion-o-baja
+Fuente oficial,https://www.cdc.gov/food-safety/es/foods/el-pollo-y-la-intoxicacion-alimentaria.html
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Federal_de_Proteccion_al_Consumidor.pdf
+,
+Edición,"Recepcion A:G y Control; datos complementarios se editan en Trazabilidad, misma fila e ID. H:L ocultas son fórmulas, no editar."
+Límite,No registros con distinta fila/ID; no libera producto. Campos en blanco alertan; placeholders requieren responsable.

@@ -1,0 +1,18 @@
+DEMO Agencia de viajes administrativa,Privado / ficticio
+Alcance,"Cotizaciones ficticias en MXN e inventario de evidencias por ID. Sin búsquedas o reservas de vuelos/hoteles reales, emisión, cobro, visa, pasaportes ni excursión."
+Corte demo,2026-10-04
+Efectos,"Sin cobros, mensajes, trámites ni compras."
+Fórmulas,Hasta fila 1000; blanco no alerta. IDs únicos; no duplicar.
+Validación,Dropdown estricto; rechazo UI no probado.
+REQ / registro,LGT art.48 y RNT: agencias de viajes incluidas. Clasificar minorista/operadora y documentación ante SECTUR. Demo no inscrita ni habilitada.
+REQ / contrato y constancias,"NOM-010-TUR-2001 vigente, 6.2: copia de contrato/constancia según función, documentos del prestador final y clave. Anticipos con recibo; informar cancelación. Hoja no emite contrato, cupón ni boleto."
+REQ / paquetes y responsabilidades,"NOM-010 6.2.5: detallar servicios, características, duración, total, vigencia, pago/anticipo/reembolso y cancelación. No tratar proveedor externo como exención automática de responsabilidad de agencia."
+REQ / consumidor y datos,"LFPC: total con cargos, condiciones y comprobante. LFPDPPP: aviso/finalidad/accesos. IDs ficticios, no pasaportes, contactos ni pagos."
+POR VERIFICAR / actividad,"Localidad, permisos, categorías, proveedores y contrato real. Guías, transporte y aventura requieren requisitos propios si se ofrecen; fuera de esta demo."
+BP / seguimiento,"Total demo base+cargos; caducidad de cotización con corte fijo, documentos faltantes alertan. REVISION HUMANA no confirma disponibilidad ni emisión. No reserva, pago o envío."
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf
+Fuente oficial,https://www.ventanillaturismo.gob.mx/
+Fuente oficial,https://platiica.economia.gob.mx/normalizacion/nom-010-tur-2001/
+Fuente oficial,https://www.gob.mx/cms/uploads/attachment/file/12894/NOM-010-TUR-2001.pdf
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Federal_de_Proteccion_al_Consumidor.pdf
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf

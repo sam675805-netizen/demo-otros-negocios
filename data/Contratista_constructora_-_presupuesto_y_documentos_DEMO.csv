@@ -1,0 +1,18 @@
+DEMO Contratista y constructora administrativa,Privado / ficticio
+Alcance,"Presupuesto y seguimiento documental ficticio por obra ID. Sin cálculo estructural, planos, instrucciones de obra, nómina, ejecución, autorizaciones o compra."
+Corte demo,2026-10-04
+Efectos,"Sin cobros, mensajes, trámites ni compras."
+Fórmulas,Hasta fila 1000; blanco no alerta. IDs únicos; no duplicar.
+Validación,Dropdown estricto; rechazo UI no probado.
+REQ condicional / seguridad,NOM-031-STPS-2011 vigente: obras según campo de aplicación; clasificar tamaño y requisitos. Obras pequeñas: actividades/riesgos/medidas; medianas/grandes: análisis y sistema según numeral. Esta matriz BP no es plan de seguridad ni evaluación de riesgos.
+REQ condicional / laboral,"LFT arts.13-15: subcontratación especializada exige condiciones de especialización, contrato escrito y registro STPS cuando aplica. No afirmar REPSE universal a toda constructora; clasificar relación y actividad."
+REQ condicional / IMSS,"SIROC oficial distingue propietario/contratista/subcontratista/intermediario y obra pública/privada. Confirmar patrón, obligación y registro/incidencias en fuente IMSS antes del piloto. No registro realizado ni plazo inventado."
+REQ / consumidor y datos,"LFPC según relación de consumo: total, condiciones y comprobante. LFPDPPP si se tratan datos personales. Solo IDs, sin trabajadores reales, salarios o identificaciones."
+POR VERIFICAR / obra,"Localidad, licencias, responsables técnicos, proyecto, contratos y autorizaciones por obra. Permisos laborales/seguridad y obra son distintos. No documentos emitidos ni habilitación acreditada."
+BP / costos,"Cantidad por unidad única y costo unitario total ficticio; importe calculado y estados revisables. No estimación contractual, factura, pago ni autorización de trabajo."
+Fuente oficial,https://platiica.economia.gob.mx/normalizacion/nom-031-stps-2011/
+Fuente oficial,https://dof.gob.mx/normasOficiales/4376/stps/stps.htm
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf
+Fuente oficial,https://www.imss.gob.mx/siroc/preguntas-frecuentes/sistemas/siroc/operativas
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Federal_de_Proteccion_al_Consumidor.pdf
+Fuente oficial,https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
